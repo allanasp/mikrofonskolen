@@ -98,15 +98,37 @@
       "simplified": {
         "title": "Hvor simulationen forenkler",
         "items": [
-          "Kilden regnes som et punkt. Virkelige kilder er større, så nærhedseffekten tæt på er ofte mindre end formlen siger. Løftet er derfor sat til højst 16 dB.",
-          "Mikrofontyperne har typiske træk, ikke klangen fra en bestemt model. Følsomhed, egenstøj og frekvensgang er eksempler, ikke data fra et datablad.",
+          "Kilden regnes som et punkt. Virkelige kilder er større, så nærhedseffekten tæt på er ofte mindre end formlen siger. Løftet er derfor sat til højst 16 dB. Et ottetal kan ifølge Sound On Sound give over 20 dB ved 100 Hz på 5 cm.",
+          "Følsomhed og egenstøj kommer fra kendte modeller: Shure SM58 for dynamisk, Neumann U 87 Ai i nyre for kondensator og Royer R-121 for bånd. Frekvensgangen er en skitse af hver type, ikke målt kurve fra modellen.",
           "Polarmønsteret er det samme ved alle frekvenser, bortset fra et enkelt tab af diskant fra siden. Virkelige mikrofoner er mere retningsbestemte i toppen og mindre i bassen.",
           "Rummet er en jævn efterklang på cirka 0,6 sekunder uden tidlige refleksioner. Afstanden, hvor en kugle hører lige meget rum og direkte lyd, er sat til 1 m.",
-          "Kildernes niveau er antagelser: 80 dB SPL for stemme og guitar og 105 dB SPL for trommer, målt 30 cm væk.",
+          "Kildernes niveau 30 cm væk er antagelser: 80 dB SPL for stemme svarer til kraftig tale hos DPA. 105 dB SPL for trommer ligger lidt over en lilletrommes gennemsnit. 80 dB SPL for guitar er uden kilde [MANGLER].",
           "Transienter vises kun gennem frekvensgangen. Membranens masse og overstyring af mikrofon og preamp er ikke med.",
           "Vinklen er i ét plan. Mikrofonen står på samme højde som kilden.",
           "Lydkilderne er syntetiske, så de lyder enklere end en rigtig sanger, guitar og trommesæt."
         ]
+      },
+      "sources": {
+        "title": "Kilder",
+        "intro": "Formlerne og tallene bygger på disse kilder. Hvor der ikke er en kilde, står der [MANGLER].",
+        "uses": {
+          "robjohns": "Polarmønstrenes formel, supernyre 0,37 + 0,63 og nul ved 126 grader, retningsindeks.",
+          "maher": "Andel af rumlyd (1/3 for nyre og ottetal) og afstandsfaktor 1,7.",
+          "shure": "Vinklen med bedst dæmpning: 180 grader for nyre og 126 grader for supernyre.",
+          "inglis": "Nærhedseffekten stiger 6 dB pr. oktav, over 20 dB ved 100 Hz på 5 cm for ottetal, cirka det halve for nyre.",
+          "sm58": "Følsomhed for dynamisk mikrofon: 1,85 mV/Pa.",
+          "u87": "Følsomhed og egenstøj for kondensator: 28 mV/Pa og 12 dB-A i nyre. Neumann beskriver frekvensgangen som flad på aksen.",
+          "neumannLdc": "En stor membran bliver smallere i toppen fra cirka 8 kHz, så lyd fra siden mister diskant.",
+          "r121": "Følsomhed for bånd: 4,5 mV/Pa, og frekvensgang 30 Hz til 15 kHz ±3 dB.",
+          "rme": "Preampens egenstøj: −129,8 dBu. Simulationen bruger −128 dBu.",
+          "sengpielSpl": "94 dB SPL er 1 Pa, 0 dBu er 0,775 V, og +4 dBu er studieniveau.",
+          "dpaSpeech": "Tale 25 cm væk: 70 dB normal, 82 dB kraftig.",
+          "skalevik": "En lilletrommes lydeffekt, som giver cirka 100 dB(A) 30 cm væk.",
+          "maherRoom": "Kritisk afstand ud fra rummets absorption. Værdien 1 m er et valg for et mellemstort rum.",
+          "karplus": "Algoritmen bag guitarens strenge.",
+          "peterson": "Formanterne for vokalerne a og o (730, 1090, 2440 Hz og 570, 840, 2410 Hz).",
+          "cookbook": "Filtrene til nærhedseffekt og klang, lavet med bilineær transformation."
+        }
       }
     }
   }

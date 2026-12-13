@@ -2,6 +2,7 @@
 /* The explanations next to the lesson. The "Right now" lines follow the settings */
 import type { MicSettings, MicState } from '~/mikrofon/model'
 import { MIC_ORDER, randomEnergyEfficiency, toDb } from '~/mikrofon/model'
+import { REFERENCES } from '~/mikrofon/references'
 
 const props = defineProps<{
   settings: MicSettings
@@ -87,6 +88,16 @@ const simplified = computed(() => (tm('lesson.explain.simplified.items') as unkn
         <li v-for="(item, i) in simplified" :key="i">{{ item }}</li>
       </ul>
     </GTDetails>
+
+    <GTDetails :summary="t('lesson.explain.sources.title')">
+      <p class="intro">{{ t('lesson.explain.sources.intro') }}</p>
+      <ol class="list">
+        <li v-for="source in REFERENCES" :key="source.id">
+          <a :href="source.url" class="cite" rel="noopener">{{ source.citation }}</a>
+          <span class="use">{{ t(`lesson.explain.sources.uses.${source.id}`) }}</span>
+        </li>
+      </ol>
+    </GTDetails>
   </section>
 </template>
 
@@ -154,5 +165,21 @@ const simplified = computed(() => (tm('lesson.explain.simplified.items') as unkn
   gap: var(--space-sm);
   color: var(--color-text-secondary);
   line-height: var(--line-height-relaxed);
+}
+
+.intro {
+  margin: 0 0 var(--space-md);
+  color: var(--color-text-secondary);
+}
+
+/* Each source: the citation as a link, and below it what it is used for */
+.cite {
+  display: block;
+  color: var(--color-primary);
+  overflow-wrap: anywhere;
+}
+
+.use {
+  display: block;
 }
 </style>

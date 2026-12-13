@@ -36,7 +36,9 @@ export const MIC_ORDER: MicType[] = ['dynamic', 'condenser', 'ribbon']
 export const SOURCE_ORDER: SourceId[] = ['voice', 'guitar', 'drums']
 
 /**
- * Typical values chosen for the simulation, not one particular model.
+ * Values taken from well-known models (see the sources in references.ts):
+ * dynamic from Shure SM58 (1.85 mV/Pa), condenser from Neumann U 87 Ai in cardioid (28 mV/Pa, 12 dB-A),
+ * ribbon from Royer R-121 (4.5 mV/Pa). The frequency response is still a sketch of each type, not of the model.
  * sensitivity: output in volt per pascal. selfNoise: equivalent noise in dB SPL (A), only for condensers,
  * whose own electronics set the noise floor. offAxisTop: how much treble is lost at 90° (dB at 8 kHz and up).
  */
@@ -49,9 +51,9 @@ export interface MicSpec {
 }
 
 export const MICS: Record<MicType, MicSpec> = {
-  dynamic: { patterns: ['omni', 'cardioid', 'supercardioid'], defaultPattern: 'cardioid', sensitivity: 0.002, selfNoise: null, offAxisTop: -3 },
-  condenser: { patterns: ['omni', 'cardioid', 'supercardioid', 'figure8'], defaultPattern: 'cardioid', sensitivity: 0.02, selfNoise: 10, offAxisTop: -6 },
-  ribbon: { patterns: ['figure8'], defaultPattern: 'figure8', sensitivity: 0.002, selfNoise: null, offAxisTop: -2 },
+  dynamic: { patterns: ['omni', 'cardioid', 'supercardioid'], defaultPattern: 'cardioid', sensitivity: 0.00185, selfNoise: null, offAxisTop: -3 },
+  condenser: { patterns: ['omni', 'cardioid', 'supercardioid', 'figure8'], defaultPattern: 'cardioid', sensitivity: 0.028, selfNoise: 12, offAxisTop: -6 },
+  ribbon: { patterns: ['figure8'], defaultPattern: 'figure8', sensitivity: 0.0045, selfNoise: null, offAxisTop: -2 },
 }
 
 /* Level of each source at 30 cm, in dB SPL. Assumptions for the simulation, not measurements */
@@ -60,11 +62,11 @@ export const SOURCE_SPL: Record<SourceId, number> = { voice: 80, guitar: 80, dru
 export const REF_DISTANCE = 0.3
 /* Distance where an omni hears as much room as direct sound. A choice for a medium room */
 export const CRITICAL_DISTANCE = 1
-/* Preamp noise (equivalent input noise) in dBu, a typical good preamp */
+/* Preamp noise (equivalent input noise) in dBu. RME Fireface UFX III states -129.8 dBu (A), the thermal limit at 150 ohm is about -131 dBu */
 export const PREAMP_EIN = -128
 /* The level the preamp brings the signal to */
 export const TARGET_DBU = 4
-/* The proximity lift is capped here. A point source gives more, real sources are bigger than a point */
+/* The proximity lift is capped here. A point source gives more (over 20 dB at 5 cm for a figure-8, Sound On Sound 2021), real sources are bigger than a point */
 export const PROXIMITY_CAP_DB = 16
 
 export function polarGain(pattern: Pattern, angleDeg: number): number {
@@ -150,7 +152,8 @@ export function toneFilters(mic: MicType, fs: number): Iir[] {
     case 'dynamic':
       return [biquad('peaking', 5000, 1, 4, fs), biquad('lowpass', 11000, 0.7, 0, fs), biquad('highpass', 50, 0.7, 0, fs)]
     case 'condenser':
-      return [biquad('highshelf', 10000, 0.7, 2.5, fs)]
+      /* Neumann calls the U 87 Ai flat on axis. The small lift up high is an assumption for a typical large-diaphragm condenser */
+      return [biquad('highshelf', 10000, 0.7, 1.5, fs)]
     case 'ribbon':
       return [biquad('highshelf', 7000, 0.6, -5, fs), biquad('lowpass', 16000, 0.6, 0, fs)]
   }
