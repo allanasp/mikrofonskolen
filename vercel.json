@@ -1,0 +1,16 @@
+{
+  "framework": "nuxtjs",
+  "installCommand": "bun install",
+  "buildCommand": "bun run generate",
+  "outputDirectory": ".output/public",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    }
+  ]
+}

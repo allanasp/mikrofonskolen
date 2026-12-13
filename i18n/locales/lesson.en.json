@@ -1,0 +1,113 @@
+{
+  "lesson": {
+    "title": "The microphone",
+    "controlsTitle": "Setup",
+    "start": "Start sound",
+    "stop": "Stop sound",
+    "preparing": "Getting the sound ready …",
+    "soundNote": "The sound only starts when you press. Turn the volume down on your device before you start the first time.",
+    "noAudio": "Your browser cannot play sound with Web Audio. The diagrams and texts still work.",
+    "mic": "Microphone",
+    "mics": {
+      "dynamic": "Dynamic",
+      "dynamicHint": "A coil on a diaphragm in a magnetic field",
+      "condenser": "Large diaphragm condenser",
+      "condenserHint": "A light diaphragm as one plate of a capacitor",
+      "ribbon": "Ribbon",
+      "ribbonHint": "A thin metal ribbon in a magnetic field"
+    },
+    "pattern": "Polar pattern",
+    "patterns": {
+      "omni": "Omni",
+      "cardioid": "Cardioid",
+      "supercardioid": "Supercardioid",
+      "figure8": "Figure eight"
+    },
+    "patternNote": {
+      "dynamic": "Dynamic microphones are usually omni, cardioid or supercardioid, so those three can be chosen here.",
+      "condenser": "Many large diaphragm condensers can switch between several patterns.",
+      "ribbon": "The ribbon is open on both sides, so the classic ribbon microphone is a figure eight. Ribbons with other patterns exist, but only the figure eight is here."
+    },
+    "source": "Sound source",
+    "sources": {
+      "voice": "Voice",
+      "guitar": "Acoustic guitar",
+      "drums": "Drums"
+    },
+    "distance": "Distance to the source in cm",
+    "angle": "Angle of the source from the front of the microphone in degrees",
+    "quick": "Quick distances",
+    "quickDistances": "{cm} cm",
+    "volume": "Volume in per cent",
+    "matchLevel": "Keep the level: turn the gain as an engineer would",
+    "reference": "Hear the source without microphone and room",
+    "referenceOn": "You are hearing the source itself without microphone and room.",
+    "reset": "Reset",
+    "readouts": {
+      "title": "Readout",
+      "direction": "Direction",
+      "proximity": "Proximity effect at 100 Hz",
+      "ratio": "Direct sound against room",
+      "gain": "Preamp gain",
+      "snr": "Signal to noise",
+      "fixedGain": "fixed from 30 cm"
+    },
+    "polar": {
+      "title": "Polar diagram",
+      "front": "Front",
+      "back": "Back",
+      "source": "Source",
+      "inverted": "Dashed: opposite polarity",
+      "desc": "{pattern}. The source is {angle} degrees from the front and is heard at {db} dB relative to the front. From behind: {rear}.",
+      "rearNull": "a null, nothing is heard",
+      "rearDb": "{db} dB",
+      "rearSame": "as loud as from the front, but with opposite polarity",
+      "nullAt": " Null at {angle} degrees."
+    },
+    "response": {
+      "title": "Frequency response of the direct sound",
+      "far": "Dashed: the same microphone far away on axis",
+      "desc": "At 100 Hz {low} dB, at 1 kHz {mid} dB and at 10 kHz {high} dB. 0 dB is a neutral microphone far away on axis.",
+      "axis": "dB"
+    },
+    "status": "{mic}, {pattern}, {source}, {cm} cm, {angle} degrees. Proximity effect {prox} dB at 100 Hz. Direct sound against room {ratio} dB.",
+    "explain": {
+      "title": "What is going on?",
+      "proximity": {
+        "title": "Proximity effect",
+        "body": "A directional microphone measures the difference in pressure between the front and the back of its diaphragm. Close to a source the wavefront is curved, and the pressure difference grows more at low notes than far away. The result is more bass the closer you get. That is why a singer can sound warm and big right up at the microphone.",
+        "omni": "An omni only measures the pressure on the front, not the difference. So it has no proximity effect. Try switching to cardioid or figure eight at 5 cm and hear the bass come.",
+        "now": "Right now: the bass at 100 Hz is lifted {db} dB compared to the same microphone far away. The lift starts around {hz} Hz and grows towards lower notes.",
+        "use": "The proximity effect can be used for fullness, or tamed with a low cut or by backing off a little. The figure eight has the strongest, because it is a pure pressure gradient microphone."
+      },
+      "direction": {
+        "title": "Directivity",
+        "body": "The polar pattern shows how much the microphone hears from each direction. An omni hears the same from all sides. A cardioid is 6 dB weaker from the side and hears nothing from straight behind. A supercardioid is narrower with its nulls around 126 degrees, but hears a little from behind. A figure eight hears the same from front and back and nothing from the sides.",
+        "room": "The pattern also decides how much room the microphone hears. A room sends sound in from every side. A cardioid and a figure eight hear a third of the room's energy compared to an omni, about 4.8 dB less, and a supercardioid about 5.7 dB less.",
+        "now": "Right now: the {pattern} hears {room} dB of room compared to an omni. It can stand {factor} times as far away as an omni and still hear as much direct sound against room. On axis, direct sound and room are equally strong at about {cd} cm.",
+        "angleNow": "The source is {angle} degrees from the front. The direct sound is {db} dB relative to the front."
+      },
+      "types": {
+        "title": "Dynamic, condenser and ribbon",
+        "dynamic": "Dynamic: a coil sits on the diaphragm and moves in a magnetic field. Diaphragm and coil weigh more than in the other types, so it follows fast transients a little more slowly and the top falls off. Many have a lift in the presence range. It gives a low signal and needs a lot of gain, but it handles high sound pressure and needs no power.",
+        "condenser": "Condenser: the diaphragm is one plate of a capacitor and is very light. It follows transients closely and has an open top. It gives a high signal, so it needs less gain, but it has its own electronics, which need power (usually 48 V phantom power) and add a little self noise. A large diaphragm gets more directional in the top, so sound from the side loses treble.",
+        "ribbon": "Ribbon: a thin corrugated metal ribbon hangs in a magnetic field. The ribbon is very light and follows transients well, but many ribbon microphones have a soft top. The signal is low, so it needs a lot of gain from a quiet preamp.",
+        "now": "Right now: the {mic} gives about {level} dBu at this distance. The preamp needs {gain} dB of gain to reach +4 dBu, and the signal to noise ratio is about {snr} dB.",
+        "try": "Try: voice at 1.5 m with the ribbon and then with the condenser. Hear the hiss come up when the gain has to go up."
+      },
+      "simplified": {
+        "title": "Where the simulation simplifies",
+        "items": [
+          "The source is treated as a point. Real sources are bigger, so the proximity effect close up is often smaller than the formula says. The lift is therefore capped at 16 dB.",
+          "The microphone types have typical traits, not the sound of a particular model. Sensitivity, self noise and frequency response are examples, not data from a data sheet.",
+          "The polar pattern is the same at every frequency, apart from a simple loss of treble from the side. Real microphones are more directional in the top and less in the bass.",
+          "The room is an even reverb of about 0.6 seconds without early reflections. The distance where an omni hears as much room as direct sound is set to 1 m.",
+          "The source levels are assumptions: 80 dB SPL for voice and guitar and 105 dB SPL for drums, measured 30 cm away.",
+          "Transients are only shown through the frequency response. The mass of the diaphragm and overload of microphone and preamp are not included.",
+          "The angle is in one plane. The microphone is at the same height as the source.",
+          "The sound sources are synthetic, so they sound simpler than a real singer, guitar and drum kit."
+        ]
+      }
+    }
+  }
+}

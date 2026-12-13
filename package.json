@@ -1,0 +1,31 @@
+{
+  "name": "mikrofonskolen",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "lint": "eslint .",
+    "typecheck": "node scripts/typecheck.mjs",
+    "postinstall": "nuxt prepare"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource/alata": "^5.3.1",
+    "@fontsource/staatliches": "^5.3.1",
+    "@grundtone/core": "2.22.0",
+    "@grundtone/nuxt": "^2.21.6",
+    "@nuxtjs/i18n": "^10.2.4",
+    "nuxt": "^4",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^1.17.0",
+    "eslint": "^10.16.0",
+    "sass": "^1.108.2",
+    "typescript": "^5.6",
+    "vue-tsc": "^3.4.1"
+  }
+}

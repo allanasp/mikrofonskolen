@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "title": "Mikrofonskolen · hør forskel på mikrofoner",
+    "description": "Interaktiv mikrofonskole: vælg dynamisk, kondensator eller båndmikrofon, polarmønster, afstand og vinkel, og hør forskellen live. Med nærhedseffekt, retningskarakteristik og forklaringer.",
+    "ogAlt": "Mikrofonskolen: polardiagram og frekvenskurve for en mikrofon",
+    "learningName": "Mikrofonskolen",
+    "about": ["Mikrofonteknik", "Nærhedseffekt", "Polarmønster", "Kondensatormikrofon", "Dynamisk mikrofon", "Båndmikrofon"]
+  },
+  "page": {
+    "skip": "Gå til mikrofonen",
+    "langSwitch": "English",
+    "langSwitchLabel": "Read in English",
+    "kicker": "Lab · undervisning",
+    "lead": "Vælg en mikrofon, dens polarmønster og hvor den står i forhold til stemmen, guitaren eller trommerne. Tryk på Start lyd, og hør hvad der sker, når du flytter den tættere på, drejer den væk eller skifter type. Diagrammerne viser det samme som du hører.",
+    "loading": "Mikrofonen gøres klar …",
+    "foot": {
+      "issuesTitle": "Fejl og ønsker",
+      "issuesLead": "Har du fundet en fejl, eller savner du noget? Skriv det som et issue på GitHub.",
+      "bug": "Meld en fejl",
+      "feature": "Foreslå en forbedring",
+      "source": "Kildekoden",
+      "sound": "Al lyd på siden er syntetiseret i din browser. Der er ingen optagelser.",
+      "lab": "Et Lab-projekt fra allanasp.dk. MIT-licens."
+    }
+  }
+}

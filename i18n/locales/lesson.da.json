@@ -1,0 +1,113 @@
+{
+  "lesson": {
+    "title": "Mikrofonen",
+    "controlsTitle": "Opstilling",
+    "start": "Start lyd",
+    "stop": "Stop lyd",
+    "preparing": "Gør lyden klar …",
+    "soundNote": "Lyden starter først, når du trykker. Skru ned for lyden på din enhed, før du starter første gang.",
+    "noAudio": "Din browser kan ikke afspille lyd med Web Audio. Diagrammerne og teksterne virker stadig.",
+    "mic": "Mikrofon",
+    "mics": {
+      "dynamic": "Dynamisk",
+      "dynamicHint": "Spole på en membran i et magnetfelt",
+      "condenser": "Kondensator, stor membran",
+      "condenserHint": "Let membran som den ene plade i en kondensator",
+      "ribbon": "Båndmikrofon",
+      "ribbonHint": "Et tyndt metalbånd i et magnetfelt"
+    },
+    "pattern": "Polarmønster",
+    "patterns": {
+      "omni": "Kugle",
+      "cardioid": "Nyre",
+      "supercardioid": "Supernyre",
+      "figure8": "Ottetal"
+    },
+    "patternNote": {
+      "dynamic": "Dynamiske mikrofoner findes typisk som kugle, nyre eller supernyre, så de tre kan vælges her.",
+      "condenser": "Mange kondensatormikrofoner med stor membran kan skifte mellem flere mønstre.",
+      "ribbon": "Båndet er åbent på begge sider, så den klassiske båndmikrofon er et ottetal. Der findes båndmikrofoner med andre mønstre, men her er kun ottetallet."
+    },
+    "source": "Lydkilde",
+    "sources": {
+      "voice": "Stemme",
+      "guitar": "Akustisk guitar",
+      "drums": "Trommer"
+    },
+    "distance": "Afstand til kilden i cm",
+    "angle": "Kildens vinkel fra mikrofonens front i grader",
+    "quick": "Hurtige afstande",
+    "quickDistances": "{cm} cm",
+    "volume": "Lydstyrke i procent",
+    "matchLevel": "Hold niveauet: skru på gain som en tekniker ville",
+    "reference": "Hør kilden uden mikrofon og rum",
+    "referenceOn": "Du hører kilden selv uden mikrofon og rum.",
+    "reset": "Nulstil",
+    "readouts": {
+      "title": "Aflæsning",
+      "direction": "Retning",
+      "proximity": "Nærhedseffekt ved 100 Hz",
+      "ratio": "Direkte lyd mod rum",
+      "gain": "Gain på preamp",
+      "snr": "Støjafstand",
+      "fixedGain": "fast fra 30 cm"
+    },
+    "polar": {
+      "title": "Polardiagram",
+      "front": "Front",
+      "back": "Bag",
+      "source": "Kilde",
+      "inverted": "Stiplet: modsat polaritet",
+      "desc": "{pattern}. Kilden står {angle} grader fra fronten og høres {db} dB i forhold til fronten. Bagfra: {rear}.",
+      "rearNull": "nulpunkt, intet høres",
+      "rearDb": "{db} dB",
+      "rearSame": "lige så højt som forfra, men med modsat polaritet",
+      "nullAt": " Nulpunkt ved {angle} grader."
+    },
+    "response": {
+      "title": "Frekvensgang for den direkte lyd",
+      "far": "Stiplet: samme mikrofon langt væk på aksen",
+      "desc": "Ved 100 Hz {low} dB, ved 1 kHz {mid} dB og ved 10 kHz {high} dB. 0 dB er en neutral mikrofon langt væk på aksen.",
+      "axis": "dB"
+    },
+    "status": "{mic}, {pattern}, {source}, {cm} cm, {angle} grader. Nærhedseffekt {prox} dB ved 100 Hz. Direkte lyd mod rum {ratio} dB.",
+    "explain": {
+      "title": "Hvad sker der?",
+      "proximity": {
+        "title": "Nærhedseffekt",
+        "body": "En retningsmikrofon måler forskellen i tryk mellem membranens forside og bagside. Tæt på en kilde er bølgefronten krum, og trykforskellen bliver større ved dybe toner end langt væk. Resultatet er mere bas, jo tættere du kommer. Det er derfor, en sanger kan lyde varm og stor helt oppe ved mikrofonen.",
+        "omni": "En kugle måler kun trykket på forsiden, ikke forskellen. Derfor har den ingen nærhedseffekt. Prøv at skifte til nyre eller ottetal på 5 cm og hør bassen komme.",
+        "now": "Lige nu: bassen ved 100 Hz er løftet {db} dB i forhold til den samme mikrofon langt væk. Løftet begynder omkring {hz} Hz og stiger mod dybere toner.",
+        "use": "Nærhedseffekten kan bruges til at give fylde, eller tæmmes med et lavcut eller ved at gå lidt længere væk. Ottetallet har den kraftigste, fordi det er en ren trykforskelsmikrofon."
+      },
+      "direction": {
+        "title": "Retningskarakteristik",
+        "body": "Polarmønsteret viser, hvor meget mikrofonen hører fra hver retning. En kugle hører lige meget fra alle sider. En nyre er 6 dB svagere fra siden og hører intet lige bagfra. En supernyre er smallere og har sine nulpunkter omkring 126 grader, men hører lidt bagfra. Et ottetal hører lige meget forfra og bagfra og intet fra siderne.",
+        "room": "Retningen betyder også, hvor meget rum mikrofonen hører. Et rum sender lyd ind fra alle sider. En nyre og et ottetal hører en tredjedel af rummets energi i forhold til en kugle, cirka 4,8 dB mindre, og en supernyre cirka 5,7 dB mindre.",
+        "now": "Lige nu: {pattern} hører {room} dB rum i forhold til en kugle. Den kan stå {factor} gange så langt væk som en kugle og stadig høre lige så meget direkte lyd i forhold til rum. På aksen høres direkte lyd og rum lige kraftigt ved cirka {cd} cm.",
+        "angleNow": "Kilden står {angle} grader fra fronten. Den direkte lyd er {db} dB i forhold til forfra."
+      },
+      "types": {
+        "title": "Dynamisk, kondensator og bånd",
+        "dynamic": "Dynamisk: en spole sidder på membranen og bevæger sig i et magnetfelt. Membran og spole vejer mere end i de andre typer, så den følger hurtige transienter lidt langsommere og toppen falder af. Mange har et løft i presence-området. Den giver et lavt signal og kræver meget gain, men tåler højt lydtryk og kræver ingen strøm.",
+        "condenser": "Kondensator: membranen er den ene plade i en kondensator og er meget let. Den følger transienter præcist og har en åben top. Den giver et højt signal, så den kræver mindre gain, men har sin egen elektronik, som kræver strøm (typisk fantomføding på 48 V) og giver lidt egenstøj. En stor membran bliver mere retningsbestemt i toppen, så lyd fra siden mister diskant.",
+        "ribbon": "Bånd: et tyndt bølget metalbånd hænger i et magnetfelt. Båndet er meget let og følger transienter godt, men mange båndmikrofoner har en blød top. Signalet er lavt, så den kræver meget gain fra en støjsvag preamp.",
+        "now": "Lige nu: {mic} giver cirka {level} dBu ud ved denne afstand. Preampen skal give {gain} dB gain for at nå +4 dBu, og støjafstanden er cirka {snr} dB.",
+        "try": "Prøv: stemme på 1,5 m med båndmikrofon og derefter med kondensator. Hør hvordan suset kommer frem, når gain skal op."
+      },
+      "simplified": {
+        "title": "Hvor simulationen forenkler",
+        "items": [
+          "Kilden regnes som et punkt. Virkelige kilder er større, så nærhedseffekten tæt på er ofte mindre end formlen siger. Løftet er derfor sat til højst 16 dB.",
+          "Mikrofontyperne har typiske træk, ikke klangen fra en bestemt model. Følsomhed, egenstøj og frekvensgang er eksempler, ikke data fra et datablad.",
+          "Polarmønsteret er det samme ved alle frekvenser, bortset fra et enkelt tab af diskant fra siden. Virkelige mikrofoner er mere retningsbestemte i toppen og mindre i bassen.",
+          "Rummet er en jævn efterklang på cirka 0,6 sekunder uden tidlige refleksioner. Afstanden, hvor en kugle hører lige meget rum og direkte lyd, er sat til 1 m.",
+          "Kildernes niveau er antagelser: 80 dB SPL for stemme og guitar og 105 dB SPL for trommer, målt 30 cm væk.",
+          "Transienter vises kun gennem frekvensgangen. Membranens masse og overstyring af mikrofon og preamp er ikke med.",
+          "Vinklen er i ét plan. Mikrofonen står på samme højde som kilden.",
+          "Lydkilderne er syntetiske, så de lyder enklere end en rigtig sanger, guitar og trommesæt."
+        ]
+      }
+    }
+  }
+}

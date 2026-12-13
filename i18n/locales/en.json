@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "title": "Mikrofonskolen · hear how microphones differ",
+    "description": "Interactive microphone school: pick a dynamic, condenser or ribbon microphone, a polar pattern, a distance and an angle, and hear the difference live. With proximity effect, directivity and explanations.",
+    "ogAlt": "Mikrofonskolen: polar diagram and frequency curve of a microphone",
+    "learningName": "Mikrofonskolen (microphone school)",
+    "about": ["Microphone technique", "Proximity effect", "Polar pattern", "Condenser microphone", "Dynamic microphone", "Ribbon microphone"]
+  },
+  "page": {
+    "skip": "Skip to the microphone",
+    "langSwitch": "Dansk",
+    "langSwitchLabel": "Læs på dansk",
+    "kicker": "Lab · teaching",
+    "lead": "Choose a microphone, its polar pattern and where it stands in relation to the voice, the guitar or the drums. Press Start sound and hear what happens as you move it closer, turn it away or change type. The diagrams show the same thing you hear.",
+    "loading": "Getting the microphone ready …",
+    "foot": {
+      "issuesTitle": "Bugs and wishes",
+      "issuesLead": "Found a bug or missing something? Write it as an issue on GitHub.",
+      "bug": "Report a bug",
+      "feature": "Suggest an improvement",
+      "source": "Source code",
+      "sound": "All sound on this page is synthesised in your browser. There are no recordings.",
+      "lab": "A Lab project from allanasp.dk. MIT licence."
+    }
+  }
+}
